@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.svg" sizes="48x48" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/rezept1.css">
+    <title>Würstchengulasch</title>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <div class="header_box">
+        <header>
+            <a href="index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
+            <nav id="header-nav" class="header-nav">
+                <ul class="desktop-menu">
+                    <li><a href="./index.html" class="header_nav_link active-page">Start</a></li>
+                    <li><a href="./rezept1.html" class="header_nav_link">Rezept des Tages</a></li>
+                    <li><a href="./contact.html" class="header_nav_link">Kontakt</a></li>
+                    <li><a href="./imprint.html" class="header_nav_link">Impressum</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <!-- -----end----- -->
+
+    <!-- Content Section -->
+    <main class="content">
+        <!-- Section Banner -->
+        <section class="sectionBanner">
+            <h1>Würstchengulasch</h1>
+            <div class="imgBanner"></div>
+            <div class="iconContent">
+                <div class="icon_info">
+                    <img class="min-icon" src="./assets/img/icons/clock-regular.svg" alt="">
+                    <Span>15 min</Span>
+                </div>
+                <div class="icon_info">
+                    <img class="min-icon" src="./assets/img/icons/brain-solid.svg" alt="">
+                    <span>simpel</span>
+                </div>
+                <div class="icon_info">
+                    <img class="min-icon" src="./assets/img/icons/calendar-alt-regular.svg" alt="">
+                    <span>14.06.2025</span>
+                </div>
+            </div>
+            <div class="separator"></div>
+        </section>
+
+        <!-- Section Table -->
+        <section class="sectionTable">
+            <form onsubmit="calculatePortion(); return false">
+                <div class="inputsection">
+                    <label for="itemamount">Zutaten für: </label>
+                    <input type="number" id="itemamount" value="4" min="1" max="10" required>
+                    <label for="button">
+                        <button type="submit" id="button" class="button" name="Portionen">Portionen</button>
+                </div>
+            </form>
+
+            <table>
+                <tr>
+                    <td><span id="ingredients1"></span>g Wiener Würstchen</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients2"></span> Zwiebel</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients3"></span> Knoblauchzehe</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients4"></span> rote Paprikaschote</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients5"></span> EL Olivenöl</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients6"></span>g Speckwürfel</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients7"></span> EL Tomatenmark</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients8"></span>ml Rinderbrühe</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients9"></span>g gehackte Tomaten</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients10"></span>g Crème fraîche</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients11"></span> TL Paprikapulver edelsüß</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients12"></span> EL gehackte Petersilie</td>
+                </tr>
+
+                <tr>
+                    <td><span id="ingredients13"></span>Salz und Pfeffer</td>
+                </tr>
+            </table>
+        </section>
+
+
+        <section class="sectionPreparation">
+            <h2>Zubereitung</h2>
+
+            <div class="iconContent">
+                <div class="icon_info">
+                    <img class="min-icon" src="./assets/img/icons/clock-regular.svg" alt="">
+                    <Span>Kochzeit: 20 min</Span>
+                </div>
+                <div class="icon_info">
+                    <img class="min-icon" src="./assets/img/icons/clock-regular.svg" alt="">
+                    <span>Gesamtzeit: 35 min</span>
+                </div>
+            </div>
+
+            <ol>
+                <li>Würstchen in Scheiben schneiden. Zwiebel und Knoblauch klein schneiden. Paprika würfeln.</li>
+                <li>Öl in einem Topf erhitzen und Speck und Zwiebeln für 2 Minuten anbraten. Würstchen, Knoblauch und
+                    Paprika zugeben und weitere 2 Minuten braten. Tomatenmark einrühren und kurz anrösten.</li>
+                <li>Rinderbrühe und gehackten Tomaten unterrühren und alles mit Paprikapulver, Salz und Pfeffer würzen.
+                    Würstchengulasch bei mittlerer Hitze 20 Minuten köcheln lassen. Kurz vor Ende der Kochzeit
+                    Petersilie und Crème fraîche unterheben. </li>
+            </ol>
+            <a class="button" href="https://www.gaumenfreundin.de/wuerstchengulasch/" target="_blank">Link zum Rezept</a>
+            
+            <div class="author">
+                <h3>Rezept erstellt von</h3>
+                <div class="profilpicture">
+                    <img src="./img/Ben.JPG">
+                    <h2>Ben</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- -----end----- -->
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer_inside">
+            <div>
+                <a href="index.html"><img src="./img/logo.png" alt="Logo" class="logo kochwelt_logo_footer"></a>
+            </div>
+            <div class="footer_content_right social-media">
+                <a href="https://www.facebook.com/" target="_blank"><img class="social-media-pic"
+                        src="./img/facebook_white.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img class="social-media-pic"
+                        src="./img/instagram_white.png" alt="Instagram"></a>
+                <a href="https://x.com/" target="_blank"><img class="social-media-pic" src="./img/twitter_white.png"
+                        alt="Twittter"></a>
+            </div>
+        </div>
+
+    </footer>
+    <!-- -----end----- -->
+     
+<script src="./scripts/calculateReciept1.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+    font-family: "PT Sans", sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+.aot {
+    background-image: url(./img/header.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+}
+
+.header-img {
+    width: 200px;
+    height: auto;
+    padding-left: 100px;
+    filter: drop-shadow(0px 0px 4px white);
+}
+
+
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    margin-left: 16px;
+}
+
+.nav-link:hover {
+    color: #b08541;
+}
+
+.social-link {
+    width: auto;
+    height: 20px;
+    margin-left: 16px;
+}
+
+.social-link:hover {
+    filter: drop-shadow(0px 0px 3px #ac7113);
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 84px;
+    margin: 0;
+    font-family: viga;
+    font-weight: 100;
+    text-align: center;
+}
+
+.button {
+    background-color: #b08541;
+    color: white;
+    text-decoration: none;
+    padding: 16px;
+}
+
+.mt-16 {
+    margin-top: 16px;
+}
+
+.button:hover {
+    background-color: #ffbe56;
+}
+
+.section-quicklinks {
+    background-color: black;
+    padding: 80px 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+
+}
+
+.quicklink {
+    display: flex;
+    flex-direction: column;
+    color: #b08541;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    gap: 8px;
+    /* width: 30%; */
+    flex: 1;
+    /* to be discussed with designer */
+}
+
+.quicklink img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.buy-ticket-section {
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+}
+
+.buy-ticket-img-left {
+    height: 280px;
+
+}
+
+.buy-ticket-section-text {
+    padding: 40px;
+    height: 200px;
+    flex: 1;
+
+}
+
+.buy-ticket-section-text h2 {
+    margin: 0;
+}
+
+.seperator {
+    background-color: rgb(255, 255, 255);
+    width: 1px;
+    height: 200px;
+    margin-right: 10px;
+}
+
+.buy-ticket-container {
+    width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.slogan-section {
+    color: #b08541;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 80px 80px;
+    text-align: center;
+
+}
+
+.video-section {
+    background-image: url(./img/bottom.png);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    display: flex;
+    background-color: #000000;
+    padding: 80px 80px;
+}
+
+.half-width {
+    width: 50%;
+
+}
+
+.footer-social-media-icon {
+    width: 32px;
+
+
+}
+
+.footer-left {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: flex-end;
+    padding-right: 16px;
+}
+
+.footer-center {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 16px;
+}
+
+input {
+    height: 41px;
+    flex: 1;
+}
+
+input::placeholder {
+    color: rgba(0, 0, 0, 0, 4);
+}
+
+.button-footer {
+    width: 200px;
+    border-width: 0;
+    padding-left: 16px;
+
+}
+
+.footer-form {
+    display: flex;
+}
+
+@media(max-width: 950px) {
+    .buy-ticket-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .buy-ticket-img-left {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .seperator {
+        display: none;
+        /* width: 200px; 
+      height: 1px;
+      margin-bottom: 16px;*/
+    }
+
+    .buy-ticket-container {
+        margin-bottom: 40px;
+    }
+
+    .buy-ticket-container button {
+        width: 100%;
+        text-align: center;
+    }
+    p {
+        margin-block-start: 0;
+        margin-block-end: 0;
+    }
+}
+
+@media(max-width:700px) {
+    .hide-mobile {
+        display: none;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+    footer{
+        flex-direction: column;
+        align-items: center;
+    }
+    .full-width-mobile{
+        width: 100%;
+    }
+    .footer-left{
+        text-align: center;
+        padding: 0;
+        margin-bottom: 32px;
+    }
+
+}
+
+@media(max-width:600px) {
+    .section-quicklinks {
+        flex-direction: column;
+        gap: 100px;
+    }
+}

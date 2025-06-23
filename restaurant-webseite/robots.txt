@@ -1,0 +1,5 @@
+# Verbieten aller rechtlichen Seiten
+User-agent:*
+Disallow: /datenschutz.html
+Disallow: /impressum.html
+Disallow: /widerruf
