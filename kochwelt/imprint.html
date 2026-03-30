@@ -4,34 +4,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <link rel="icon" href="favicon.svg" sizes="48x48" />
     <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/rezept1.css">
-    <title>Impressum</title>
+    <title>Kochwelt</title>
 </head>
 
 <body>
     <!-- Header Section -->
     <div class="header_box">
         <header>
-            <a href="index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
+            <a href="./index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
             <nav id="header-nav" class="header-nav">
                 <ul class="desktop-menu">
-                    <li><a href="./index.html" class="header_nav_link active-page">Start</a></li>
+                    <li><a href="./index.html" class="header_nav_link">Start</a></li>
                     <li><a href="./rezept1.html" class="header_nav_link">Rezept des Tages</a></li>
                     <li><a href="./contact.html" class="header_nav_link">Kontakt</a></li>
-                    <li><a href="./imprint.html" class="header_nav_link">Impressum</a></li>
+                    <li><a href="./imprint.html" class="header_nav_link active-page">Impressum</a></li>
+                    <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
                 </ul>
+                <div class="hamburger-icon" onclick="toggleMobileMenu(this)">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                    <ul class="mobile-menu">
+                        <li><a href="./index.html" class="mobile-nav-link">Start</a></li><hr>
+                        <li><a href="./rezept1.html" class="mobile-nav-link">Rezept des Tages</a></li><hr>
+                        <li><a href="./contact.html" class="mobile-nav-link">Kontakt</a></li><hr>
+                        <li><a href="./imprint.html" class="mobile-nav-link">Impressum</a></li><hr>
+                        <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
+                    </ul>
+                </div>
             </nav>
         </header>
     </div>
     <!-- -----end----- -->
 
-    <!-- Content Section -->
+
     <main class="content">
-        <h1>Impressum</h1>
+        <div class="impressum-css">
+            <div>
+                <h2>Impressum</h2>
+            </div>
+            <div>
+                <p>Angaben gemäß § 5 TMG: <br>
+                    <br>
+                    Michael Tadros <br>
+                    Kochwelt <br>
+                    Maxmustermann St. 1 <br>
+                    11100 Max <br>
+                    Deutschland <br>
+                    <br>
+                    Telefon: +49 123 45678910 <br>
+                    E-Mail: <a href="mailto:">info@kochwelt.com</a><br>
+                    <br>
+                    Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE123456789
+                    <br>
+                    <br>
+                    Plattform der EU-Kommission zur Online-Streitbeilegung:<br>
+                    <a href="https://ec.europa.eu/odr" target="_blank">https://ec.europa.eu/od</a><br>
+                    <br>
+                    Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
+                    nicht
+                    verpflichtet, hierzu jedoch bereit. <br>
+                    <br>
+                    <h3>Logos und Bilder</h3>
+                    Created my free logo at <a href="https://logomakr.com" target="_blank">LogoMakr.com</a><br><br>
+                    Bild für Rezept "Würstchengulasch" download <a href="https://www.gaumenfreundin.de/wuerstchengulasch/" target="_blank">www.gaumenfreundin.de</a>
+                    <br><br>
+                    Bild für Rezept "Borscht" download <a href="https://pixabay.com/de/photos/borscht-suppe-lebensmittel-zwiebel-5003688/" target="_blank">www.pixabay.com</a>
+                    <br><br>
+                    Bild für Rezept "Bärlauchbutter" wurde mit Hilfe von KI (DALL·E von OpenAI) erstellt
+                </p>
+            </div>
+            <div>
+                <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:</h2>
+            </div>
+        </div>
+
+        <div class="Impressum-css">
+            <div class="verantworlich">
+                <div>
+                    <h3>Rezept "Würstchengulasch"</h3>
+                    <p>Ben Bronner <br>Berliner Straße 22 <br>85221 Dachau <br> Deutschland </p>
+                </div>
+                <div>
+                    <h3>Rezept "Deutsche Buttercreme"</h3>
+                    <p>Michael Tadros<br>Maxmustermann St. 1 <br>11100 Max <br> Deutschland </p>
+                </div>
+                <div>
+                    <h3>Rezept "Bärlauchbutter"</h3>
+                    <p>Fabian Heimrich<br>Mittlerer Siedlungsweg 29 <br>98617 Meiningen <br> Deutschland </p>
+
+                </div>
+                <div>
+                    <h3>Rezept "Borscht"</h3>
+                    <p>Wilhelm Raskop<br>Am Schützenbusch 18 <br>33428 Harsewinkel <br> Deutschland </p>
+                </div>
+            </div>
+        </div>
     </main>
-    <!-- -----end----- -->
+
 
     <!-- Footer Section -->
     <footer class="footer">
@@ -50,8 +123,12 @@
         </div>
 
     </footer>
+    <button onclick="topFunction()" id="backToTop">
+        <i>&#8593;</i>
+    </button>
     <!-- -----end----- -->
-
+    <script src="./scripts/mobil-menu.js"></script>
+    <script src="./scripts/scrollToTop.js"></script>
 </body>
 
 </html>

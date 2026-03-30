@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <link rel="icon" href="favicon.svg" sizes="48x48" />
     <link rel="stylesheet" href="./css/style.css">
     <title>Kochwelt</title>
@@ -13,14 +14,30 @@
     <!-- Header Section -->
     <div class="header_box">
         <header>
-            <a href="index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
+            <a href="./index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
             <nav id="header-nav" class="header-nav">
                 <ul class="desktop-menu">
                     <li><a href="./index.html" class="header_nav_link active-page">Start</a></li>
                     <li><a href="./rezept1.html" class="header_nav_link">Rezept des Tages</a></li>
                     <li><a href="./contact.html" class="header_nav_link">Kontakt</a></li>
                     <li><a href="./imprint.html" class="header_nav_link">Impressum</a></li>
+                    <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
                 </ul>
+                <div class="hamburger-icon" onclick="toggleMobileMenu(this)">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                    <ul class="mobile-menu">
+                        <li><a href="./index.html" class="mobile-nav-link">Start</a></li>
+                        <hr>
+                        <li><a href="./rezept1.html" class="mobile-nav-link">Rezept des Tages</a></li>
+                        <hr>
+                        <li><a href="./contact.html" class="mobile-nav-link">Kontakt</a></li>
+                        <hr>
+                        <li><a href="./imprint.html" class="mobile-nav-link">Impressum</a></li><hr>
+                        <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
+                    </ul>
+                </div>
             </nav>
         </header>
     </div>
@@ -62,22 +79,25 @@
                 </div>
                 <div class="news-desciption">
                     <a href="rezept4.html">
-                        <img src="./img/croissant.jpg" alt="Rezept4">
+                        <img src="./img/borscht-5003688_1280.jpg" alt="Borscht">
                     </a>
-                    <span>Rezept4</span>
+                    <span>Borscht</span>
                 </div>
             </div>
         </section>
 
         <!-- Section Info -->
         <section class="info">
-            <h2>Entdecken Sie die Freiheit des modernen Grillens - überall, jederzeit!</h2>
+            <h2>Entdecken Sie die Freiheit des modernen Grillens!</h2>
             <div class="info-content">
                 <div class="">
                     <span>
-                        <p>Elektrogrillen macht aus jedem Tag einen Grilltag. Egal ob auf dem Balkon, in der Wohnung oder im Garten - Sie können das ganze Jahr über Ihre Lieblingsgerichte genießen.</p>
+                        <p>Elektrogrillen macht aus jedem Tag einen Grilltag. Egal ob auf dem Balkon, in der Wohnung
+                            oder im Garten - Sie können das ganze Jahr über Ihre Lieblingsgerichte genießen.</p>
                         <br>
-                        <p>Die Jahreszeit spielt keine Rolle - bei uns ist immer Grillzeit! Während andere Grillfreunde im Winter auf ihre Lieblingsgerichte verzichten müssen, können Sie auch an Schneetagen Ihre Lieblingsspeisen zubereiten.</p>
+                        <p>Die Jahreszeit spielt keine Rolle - bei uns ist immer Grillzeit! Während andere Grillfreunde
+                            im Winter auf ihre Lieblingsgerichte verzichten müssen, können Sie auch an Schneetagen Ihre
+                            Lieblingsspeisen zubereiten.</p>
                     </span>
                 </div>
                 <div class="">
@@ -104,8 +124,13 @@
         </div>
 
     </footer>
-    <!-- -----end----- -->
 
+    <button onclick="topFunction()" id="backToTop">
+        <i>&#8593;</i>
+    </button>
+    <!-- -----end----- -->
+    <script src="./scripts/mobil-menu.js"></script>
+    <script src="./scripts/scrollToTop.js"></script>
 </body>
 
 </html>

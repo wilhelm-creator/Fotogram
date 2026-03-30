@@ -1,218 +1,199 @@
 <html>
-
 <head>
-	<title>Mein Restaurant</title>
-	<meta charset="utf-8">
+ <title>Mein Restaurant</title>
+ <meta charset="utf-8" >
 
-	<style>
-		html {
-			scroll-behavior: smooth;
+ <style>
+	html {
+  		scroll-behavior: smooth;
+		}
+	.mybody{
+		margin:0px;
+    		font-family: "Open Sans", sans-serif;
+		}
+	.atf-image{
+           	width: 100%;
+           	height: 500px;
+		object-fit: cover;
+		}
+	.Parisienne{
+		font-family: "Parisienne", cursive;
+		}
+	.main-container {
+    		/* padding-left: 100px; */
+    		background-color: rgba(0, 0, 0, 0.4);
+    		position: absolute;
+    		top: 0;
+    		left: 0;
+    		right: 0;
+    		color: white;
+    		height: 500px;
+    		display: flex;
+    		justify-content: center;
+    		align-items: center;
+    		flex-direction: column;
+		}
+	.container{
+		padding-left: 100px;
+		padding-right: 100px;
+		margin-bottom: 64;
+		}
+	.googlemaps{
+		height: 350px;
+		width: 100%;
+           	}
+	.footer {
+    		background-color: rgba(35, 38, 41);
+    		color: white;
+    		padding: 100px;
+    		display: flex;
+    		justify-content: space-between;
+		margin-bottom:0;
+		}
+	.footer-link{
+		color: white;
+		text-decoration: none;
+		cursor:pointer;
+		}
+	 .footer-link:hover {
+            	color: orange; 
+		text-decoration: underline
+        	}
+	 .link{
+		color: blue;
+		text-decoration: none;
+		cursor:pointer;
+		}
+	.link:hover {
+            	color:  #5a7357; 
+		text-decoration: underline
+        	}
+	.headline{
+		color: #1ae865;
+    		font-size: 60px;
+    		filter: drop-shadow(2px 4px 6px black);
 		}
 
-		.mybody {
-			margin: 0px;
-			font-family: "Open Sans", sans-serif;
+	.menü{
+		position: absolute;
+    		top: 32;
+    		right: 100;
 		}
-
-		.atf-image {
-			width: 100%;
-			height: 500px;
-			object-fit: cover;
+	.menü a{
+		color: white;
+		text-decoration: none;
+		cursor:pointer;
+		margin-left:32px;
 		}
-
-		.Parisienne {
-			font-family: "Parisienne", cursive;
+	.button{
+		color: black!important;
+		background-color: #87d77d;;
+		padding: 16px;
 		}
+ 	.button:hover {
+    		background-color: #5a7357;
+  }
+	
+</style>
 
-		.main-container {
-			/* padding-left: 100px; */
-			background-color: rgba(0, 0, 0, 0.4);
-			position: absolute;
-			top: 0;
-			left: 0;
-			right: 0;
-			color: white;
-			height: 500px;
-			display: flex;
-			justify-content: center;
-			align-items: center;
-			flex-direction: column;
-		}
-
-		.container {
-			padding-left: 100px;
-			padding-right: 100px;
-			margin-bottom: 64;
-		}
-
-		.googlemaps {
-			height: 350px;
-			width: 100%;
-		}
-
-		.footer {
-			background-color: rgba(35, 38, 41);
-			color: white;
-			padding: 100px;
-			display: flex;
-			justify-content: space-between;
-			margin-bottom: 0;
-		}
-
-		.footer-link {
-			color: white;
-			text-decoration: none;
-			cursor: pointer;
-		}
-
-		.footer-link:hover {
-			color: orange;
-			text-decoration: underline
-		}
-
-		.link {
-			color: blue;
-			text-decoration: none;
-			cursor: pointer;
-		}
-
-		.link:hover {
-			color: #5a7357;
-			text-decoration: underline
-		}
-
-		.headline {
-			color: #1ae865;
-			font-size: 60px;
-			filter: drop-shadow(2px 4px 6px black);
-		}
-
-		.menü {
-			position: absolute;
-			top: 32;
-			right: 100;
-		}
-
-		.menü a {
-			color: white;
-			text-decoration: none;
-			cursor: pointer;
-			margin-left: 32px;
-		}
-
-		.button {
-			color: black !important;
-			background-color: #87d77d;
-			;
-			padding: 16px;
-		}
-
-		.button:hover {
-			background-color: #5a7357;
-		}
-	</style>
-
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
-		rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
 
 
 </head>
 
 <body class="mybody">
 
-	<img class="atf-image" src="./img/aot.jpg">
+<img class="atf-image" src="./img/aot.jpg">
 
 
-	<div class="main-container">
-		<h1 class="Parisienne headline">Herzlich Willkommen</h1>
-		Hier findest du einen überblick über unsere speisen
-	</div>
+<div class="main-container">
+<h1 class="Parisienne headline">Herzlich Willkommen</h1>
+ Hier findest du einen überblick über unsere speisen 
+</div>
+ 
+<div class="menü">
+<a href="#anfahrt"class="link">Kontakt</a>
+<a href="#kontakt-aufnehmen"class="button">Online Bestellen</a>
+<a href="#Öffnungszeiten"class="link">Öffnungszeiten</a>
+</div>
 
-	<div class="menü">
-		<a href="#anfahrt" class="link">Kontakt</a>
-		<a href="#kontakt-aufnehmen" class="button">Online Bestellen</a>
-		<a href="#Öffnungszeiten" class="link">Öffnungszeiten</a>
-	</div>
+<div class="container"id="Öffnungszeiten">
+<h2 class="Parisienne">Unsere Öffnungszeiten</h2>
+ <table>
+       
+  <tr>
+    <td>Mo - Fr:</td>
+    <td>12:00 - 23:00</td>
+   </tr>
+   <tr>
+    <td>SA:</td>
+    <td>11:00 - 24:00</td>
+   </tr>
+   <tr>
+    <td>So:</td>
+    <td>11:00 - 24:00</td>
+   </tr>        
+  </table>
+</div>
 
-	<div class="container" id="Öffnungszeiten">
-		<h2 class="Parisienne">Unsere Öffnungszeiten</h2>
-		<table>
+<div class="container"id="anfahrt">
+<h2 class="Parisienne">Anfahrt</h2>
+ Unsere Adresse lautet: Am Schützenbusch 18, 33428 Harsewinkel
+<iframe class="googlemaps"src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2457.7543207208237!2d8.140677076859053!3d51.97490367644335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b98eb512d45463%3A0xd1fb87af04747742!2sAm%20Sch%C3%BCtzenbusch%2018%2C%2033428%20Harsewinkel!5e0!3m2!1sde!2sde!4v1742136131193!5m2!1sde!2sde"style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
 
-			<tr>
-				<td>Mo - Fr:</td>
-				<td>12:00 - 23:00</td>
-			</tr>
-			<tr>
-				<td>SA:</td>
-				<td>11:00 - 24:00</td>
-			</tr>
-			<tr>
-				<td>So:</td>
-				<td>11:00 - 24:00</td>
-			</tr>
-		</table>
-	</div>
+<div class="container">
+<h2 class="Parisienne">Unsere Speisekarte</h2>
+ <table>
+   <tr>
+    <td>1</td>
+    <td>Pizza</td>
+    <td>8,99 €</td>
+   </tr>
 
-	<div class="container" id="anfahrt">
-		<h2 class="Parisienne">Anfahrt</h2>
-		Unsere Adresse lautet: Am Schützenbusch 18, 33428 Harsewinkel
-		<iframe class="googlemaps"
-			src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2457.7543207208237!2d8.140677076859053!3d51.97490367644335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b98eb512d45463%3A0xd1fb87af04747742!2sAm%20Sch%C3%BCtzenbusch%2018%2C%2033428%20Harsewinkel!5e0!3m2!1sde!2sde!4v1742136131193!5m2!1sde!2sde"
-			style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-	</div>
+  <tr>
+    <td>2</td>
+    <td>Pilzpfanne</td>
+    <td>11,99 €</td>
+   </tr>
 
-	<div class="container">
-		<h2 class="Parisienne">Unsere Speisekarte</h2>
-		<table>
-			<tr>
-				<td>1</td>
-				<td>Pizza</td>
-				<td>8,99 €</td>
-			</tr>
+  <tr>
+    <td>3</td>
+    <td>Bauernsalat</td>
+    <td>10,99 €</td>
+   </tr>
+  <tr>
+    <td>4</td>
+    <td>Tiramisu</td>
+    <td>12,99 €</td>
+   </tr>
 
-			<tr>
-				<td>2</td>
-				<td>Pilzpfanne</td>
-				<td>11,99 €</td>
-			</tr>
+</table>
+Jetzt die Tageskarte <a href="./Downloads/Unsere Speisekarte.pdf" target=" blank"class="link">Herunterladen</a>
+</div>
 
-			<tr>
-				<td>3</td>
-				<td>Bauernsalat</td>
-				<td>10,99 €</td>
-			</tr>
-			<tr>
-				<td>4</td>
-				<td>Tiramisu</td>
-				<td>12,99 €</td>
-			</tr>
+<div class="container"id="kontakt-aufnehmen">
+<h2 class="Parisienne" >Kontakt aufnehmen</h2>
+Telefon: <a href="tel:01726272258"class="link">01726272258</a><br><br>
+</div>
 
-		</table>
-		Jetzt die Tageskarte <a href="./Downloads/Unsere Speisekarte.pdf" target=" blank" class="link">Herunterladen</a>
-	</div>
+<div class="container">
+E-Mail: <a href="mailto:wilhelmraskop@gmail.com"class="link">wilhelmraskop@gmail.com</a><br><br>
+Adresse: Am Schützenbusch 18, 33428 Harsewinkel<br><br>
+</div>
 
-	<div class="container" id="kontakt-aufnehmen">
-		<h2 class="Parisienne">Kontakt aufnehmen</h2>
-		Telefon: <a href="tel:01726272258" class="link">01726272258</a><br><br>
-	</div>
-
-	<div class="container">
-		E-Mail: <a href="mailto:wilhelmraskop@gmail.com" class="link">wilhelmraskop@gmail.com</a><br><br>
-		Adresse: Am Schützenbusch 18, 33428 Harsewinkel<br><br>
-	</div>
-
-	<div class="container footer">
-		<div>
-			(c) Copyright 2025 NaWi Webdesing<br>
-		</div>
-		<div>
-			<a href="Impressum.html" class="footer-link">Impressum</a>|
-			<a href="Datenschutz.html" class="footer-link">Datenschutz</a>
-		</div>
-	</div>
+<div class="container footer">
+<div>
+(c) Copyright 2025 NaWi Webdesing<br>
+</div>
+<div>
+<a href="Impressum.html"class="footer-link">Impressum</a>|
+<a href="Datenschutz.html"class="footer-link">Datenschutz</a>
+</div>
+</div>
 
 
 </body>

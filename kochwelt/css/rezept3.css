@@ -64,6 +64,16 @@
 
 }
 
+#ingredientTableContainer {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
 .sectionTable {
     display: flex;
     justify-content: center;
@@ -148,4 +158,78 @@ h1 {
     margin-right: 20px;
     margin-bottom: 15px;
     border-radius: 70px;
+}
+
+@media(max-width: 768px) {}
+
+@media(max-width: 425px) {
+    .sectionBanner {
+        padding-top: 32px;
+    }
+
+    .inputsection {
+        margin-left: 10px;
+    }
+
+    .iconContent {
+        justify-content: start;
+        flex-direction: column;
+    }
+
+    .icon_info {
+        justify-content: start;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .separator {
+        margin-top: 0px;
+    }
+
+    .inputsection input {
+        width: 90px;
+    }
+
+    .sectionPreparation a {
+        margin: auto;
+    }
+
+    .button {
+        width: 120px;
+    }
+
+}
+
+@media(max-width: 320px) {
+    .sectionBanner {
+        padding-top: 32px;
+    }
+
+    .inputsection {
+        margin-left: 10px;
+    }
+
+    .iconContent {
+        justify-content: start;
+        flex-direction: column;
+    }
+
+    .icon_info {
+        justify-content: start;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .separator {
+        margin-top: 0px;
+    }
+
+    .inputsection input {
+        width: auto;
+    }
+
+    .button {
+        width: 120px;
+    }
+
 }

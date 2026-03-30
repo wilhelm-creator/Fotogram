@@ -4,24 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <link rel="icon" href="favicon.svg" sizes="48x48" />
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/rezept4.css">
-    <title>Rezept 4</title>
+    <title>Borscht</title>
 </head>
 
 <body>
-    <!-- Header Section -->
+   <!-- Header Section -->
     <div class="header_box">
         <header>
-            <a href="index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
+            <a href="./index.html"><img src="./img/logo.png" alt="Logo" class="logo"></a>
             <nav id="header-nav" class="header-nav">
                 <ul class="desktop-menu">
-                    <li><a href="./index.html" class="header_nav_link active-page">Start</a></li>
+                    <li><a href="./index.html" class="header_nav_link">Start</a></li>
                     <li><a href="./rezept1.html" class="header_nav_link">Rezept des Tages</a></li>
                     <li><a href="./contact.html" class="header_nav_link">Kontakt</a></li>
                     <li><a href="./imprint.html" class="header_nav_link">Impressum</a></li>
+                    <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
                 </ul>
+                <div class="hamburger-icon" onclick="toggleMobileMenu(this)">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                    <ul class="mobile-menu">
+                        <li><a href="./index.html" class="mobile-nav-link">Start</a></li><hr>
+                        <li><a href="./rezept1.html" class="mobile-nav-link">Rezept des Tages</a></li><hr>
+                        <li><a href="./contact.html" class="mobile-nav-link">Kontakt</a></li><hr>
+                        <li><a href="./imprint.html" class="mobile-nav-link">Impressum</a></li><hr>
+                        <li><a href="./datenschutz.html" class="header_nav_link">Datenschutz</a></li>
+                    </ul>
+                </div>
             </nav>
         </header>
     </div>
@@ -32,7 +46,7 @@
         <div class="section1">
             <h1>Borscht</h1>
 
-            <img class="bild" src="./img/borscht-5003688_1280.jpg" alt="main">
+            <div class="imgBanner"></div>
 
             <div class="iconContent">
                 <div class="icon_info">
@@ -52,89 +66,69 @@
         </div>
 
         <div class="section2">
-            <div class="ingredient-table">
-                <p>Zutaten für</p>
-                <input type="number" id="quantity" name="quantity" min="1" max="10" class="input">
-                <input type="submit" value="Portionen" class="button btn-position" />
-            </div>
+            <form onsubmit="calculatePortion(); return false">
+                <div class="zutaten-1">
+                    <p>Zutaten für</p>
+                    <input type="number" id="quantity" name="quantity" value="4" min="1" max="10" class="zutaten-2">
+                    <button type="submit" id="button" class="button" name="Portionen">Portionen</button>
+                </div>
+            </form>
 
             <div class="ingredient-table">
                 <table>
                     <tr>
-                        <th>Menge</th>
-                        <th>Zutaten</th>
+                        <td><span id="quantity1">1.20</span> L Wasser</td>
                     </tr>
                     <tr>
-                        <td>1,20 L</td>
-                        <td>Wasser</td>
+                        <td><span id="quantity2">300</span>g Rindfleisch (z. B. Suppenfleisch ohne Knochen)</td>
                     </tr>
                     <tr>
-                        <td>300 g</td>
-                        <td>Rindfleisch (z. B. Suppenfleisch ohne Knochen)</td>
+                        <td><span id="quantity3">1</span> Zwiebel</td>
                     </tr>
                     <tr>
-                        <td>1</td>
-                        <td>Zwiebel</td>
+                        <td><span id="quantity4">2</span> Knoblauchzehen</td>
                     </tr>
                     <tr>
-                        <td>2</td>
-                        <td>Knoblauchzehen</td>
+                        <td><span id="quantity5">300</span>g frische Rote Bete</td>
                     </tr>
                     <tr>
-                        <td>300 g</td>
-                        <td>frische Rote Bete</td>
+                        <td><span id="quantity6">300</span>g Kartoffeln (mehlig- oder festkochend)</td>
                     </tr>
                     <tr>
-                        <td>300 g</td>
-                        <td>Kartoffeln (mehlig- oder festkochend)</td>
+                        <td><span id="quantity7">150</span>g Möhren</td>
                     </tr>
                     <tr>
-                        <td>150 g</td>
-                        <td>Möhren</td>
+                        <td><span id="quantity8">200</span>g Weißkohl</td>
                     </tr>
                     <tr>
-                        <td>200 g</td>
-                        <td>Weißkohl</td>
+                        <td><span id="quantity9">150</span>g Tomaten</td>
                     </tr>
                     <tr>
-                        <td>150 g</td>
-                        <td>Tomaten</td>
+                        <td><span id="quantity10">1</span> EL Rapsöl</td>
                     </tr>
                     <tr>
-                        <td>1 EL</td>
-                        <td>Rapsöl</td>
+                        <td><span id="quantity11">1</span> EL Mehl</td>
                     </tr>
                     <tr>
-                        <td>1 EL</td>
-                        <td>Mehl</td>
+                        <td><span id="quantity12">1</span> Lorbeerblatt</td>
                     </tr>
                     <tr>
-                        <td>1</td>
-                        <td>Lorbeerblatt</td>
+                        <td><span id="quantity13">0.5</span> TL Salz</td>
                     </tr>
                     <tr>
-                        <td>½ TL</td>
-                        <td>Salz</td>
+                        <td><span id="quantity14">0.5</span> TL frisch gemahlener Pfeffer</td>
                     </tr>
                     <tr>
-                        <td>½ TL</td>
-                        <td>frisch gemahlener Pfeffer</td>
+                        <td><span id="quantity15">1</span> EL Zitronensaft</td>
                     </tr>
                     <tr>
-                        <td>1 EL</td>
-                        <td>Zitronensaft</td>
+                        <td><span id="quantity16">1</span> Bd. frische Petersilie</td>
                     </tr>
                     <tr>
-                        <td>1 Bd.</td>
-                        <td>frische Petersilie</td>
+                        <td><span id="quantity17">100</span>g Saure Sahne (max. 10 % Fett)</td>
                     </tr>
                     <tr>
-                        <td>100 g</td>
-                        <td>Saure Sahne (max. 10 % Fett)</td>
-                    </tr>
-                    <tr>
-                        <td>4 Scheiben</td>
-                        <td>Vollkornbrot</td>
+                        <td><span id="quantity18">4</span> Scheiben Vollkornbrot</td>
                     </tr>
                 </table>
             </div>
@@ -167,7 +161,7 @@
         <div class="section4">
             <h3>Rezept erstellt von</h3>
             <div class="rezept-von">
-                <img class="profil-img" src="./assets/img/profile.png" alt="">
+                <img class="profil-img" src="./img/Wilhekm.JPG" alt="">
                 <h3>Wilhelm</h3>
             </div>
         </div>
@@ -192,8 +186,13 @@
         </div>
 
     </footer>
+    <button onclick="topFunction()" id="backToTop">
+        <i>&#8593;</i>
+    </button>
     <!-- -----end----- -->
-
+    <script src="./scripts/mobil-menu.js"></script>
+    <script src="./scripts/scrollToTop.js"></script>
+    <script src="./scripts/calculateResieptSimple2.js"></script>
 </body>
 
 </html>

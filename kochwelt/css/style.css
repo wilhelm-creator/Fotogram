@@ -4,6 +4,11 @@
 @import url(header_footer.css);
 @import url(content-frontpage.css);
 @import url(table.css);
+@import url(mobil-menu.css);
+@import url(responsive.css);
+@import url(impressum.css);
+@import url(contact.css);
+@import url(datenschutz.css);
 
 body {
     display: flex;
@@ -20,7 +25,7 @@ main {
 }
 
 .content {
-    min-height: 100vh;
+    min-height: 80vh;
 }
 
 .button {
@@ -33,4 +38,38 @@ main {
     margin-top: 30px;
     text-align: center;
     border: none;
+}
+
+.section-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    z-index: 99;
+    background-color: var(--primaryColor);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    transition: background-color 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #45a049;
+}
+
+#backToTop i {
+    font-size: 24px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-style: bold;
 }

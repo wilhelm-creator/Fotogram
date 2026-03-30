@@ -7,7 +7,7 @@
 
 
 // console.log(myFancyObject.height);
-// // beides gibt das gleiche aus nur mit einer anderen schreibweise
+// beides gibt das gleiche aus nur mit einer anderen schreibweise
 // console.log(myFancyObject["age"]);
 
 

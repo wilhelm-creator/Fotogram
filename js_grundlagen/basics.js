@@ -1,35 +1,35 @@
 // Variablen
 
-let hallowelt = 27; //let brauch nur einmal geschrieben werden 
+// let hallowelt = 27; //let brauch nur einmal geschrieben werden 
 
-hallowelt = 2025; // jetzt wird 2025 gelesen weil es von oben nach unten gelesen wird
+// hallowelt = 2025; // jetzt wird 2025 gelesen weil es von oben nach unten gelesen wird
 
-console.log() //sobald ich jetzt hallo weld- 
+console.log("Hallo World"); //sobald ich jetzt hallo weld- 
                         // ausgeben lasse erscheint 2025 in der console
                                                 
 
 
 
-const hallo = 27; //const kann nicht verändert werden
+// const hallo = 27; //const kann nicht verändert werden
 //deswegen ist //hallowelt = 2025; auch ausgeblendet
 //weil es ansonten eine fehler gibt 
 
 //hallowelt = 2025; 
                         
-console.log()                        
+// console.log()                        
 
 
 
 // Datentypen
 
-let myStrings = "http://127.0.0.1:5500/index.html" //einfach nur ein text
+// let myStrings = "http://127.0.0.1:5500/index.html" //einfach nur ein text
 
-let myNumber = 41.123; // eifach eine zahl
-let myFloat = 41.12;   // ist eine kommerzahl
-let myInt = 32;        // ist eine Ganzzahl
+// let myNumber = 41.123; // eifach eine zahl
+// let myFloat = 41.12;   // ist eine kommerzahl
+// let myInt = 32;        // ist eine Ganzzahl
 
-let myBoolean = true;   // true oder false
+// let myBoolean = true;   // true oder false
 
-let myArray = [2,5, "ksajdf" ]; //eine liste
+// let myArray = [2,5, "ksajdf" ]; //eine liste
 
-let myObjekt = {age : 41 , height: 175};// eine liste mit key/value paaren
+// let myObjekt = {age : 41 , height: 175};// eine liste mit key/value paaren

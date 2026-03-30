@@ -1,0 +1,259 @@
+body {
+  margin: 0;
+  color: #ffffff;
+
+  .pt-sans-regular {
+    font-family: "PT Sans", sans-serif;
+  }
+
+  .aot {
+    background-image: url("img/Bandpage/header.png");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+
+  header img {
+    height: 64px;
+  }
+
+  .navlink {
+    color: white;
+    text-decoration: none;
+    margin-right: 16px;
+
+  }
+
+  .mt-16 {
+    margin-top: 16px;
+  }
+
+  .navlink:hover {
+    color: #ac864c;
+  }
+
+  nav img {
+    height: 24px;
+    width: auto;
+    margin-left: 16px;
+  }
+
+  nav img:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 4px #ffffff);
+
+  }
+
+  h1 {
+    font-family: 'Viga';
+    font-size: 84px;
+    font-weight: 100;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    text-align: center;
+  }
+
+  .button {
+    background-color: #ac864c;
+    color: white;
+    text-decoration: none;
+    padding: 16px;
+
+  }
+
+  .section-quicklinks {
+    background-color: black;
+    padding: 80px 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+  }
+
+  .quicklinks img {
+    width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  .quicklinks {
+    display: flex;
+    flex-direction: column;
+    color: #ac864c;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    gap: 8px;
+    /* width: 30%; */
+    flex: 1;
+    /*to be discussed with designer */
+  }
+
+  .quicklinks:hover {
+    filter: drop-shadow(0px 0px 4px #ffffff);
+  }
+
+  .buy-ticket-section {
+    background-color: #272727;
+    display: flex;
+    align-items: center;
+  }
+
+  .buy-ticket-img-left {
+    width: 280px;
+    height: 280px;
+  }
+
+  .festival-info {
+    padding: 40px;
+    height: 200px;
+    flex: 1;
+    text-align: center;
+  }
+
+  .festival-info h2 {
+    margin-block-start: 0;
+  }
+
+  .seperator {
+    background-color: #ffffff;
+    width: 1px;
+    height: 200px;
+    margin-right: 10px;
+  }
+
+  .buy-ticket-container {
+    width: 300px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .slogen-section {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ac864c;
+    text-decoration: none;
+    padding: 80px 80px;
+    text-align: center;
+  }
+
+  .video-section {
+    background-image: url("./img/Bandpage/bottom.png");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+  }
+
+  footer {
+    display: flex;
+    background-color: black;
+    padding: 80px 80px;
+  }
+
+  .half-width {
+    width: 50%;
+  }
+
+  .footer-social-media-icon {
+    width: 32px;
+  }
+
+  .footer-left {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: flex-end;
+    padding-right: 16px;
+  }
+
+  .footer-center {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 16px;
+  }
+
+  input {
+    height: 41px;
+    flex-grow: 1;
+  }
+
+  input::placeholder {
+    color: rgba(0, 0, 0, 0.3);
+    padding-left: 36px;
+  }
+
+  .button-footer {
+    width: 200px;
+    border-width: 0;
+  }
+
+  .footer-form {
+    display: flex;
+  }
+
+
+  @media (max-width:950px) {
+    .buy-ticket-section {
+      flex-direction: column;
+    }
+
+    .buy-ticket-img-left {
+      width: 280px;
+      object-fit: cover;
+    }
+
+    .seperator {
+      display: none;
+    }
+  }
+
+  @media (max-width:700px) {
+    .hide-mobile {
+      display: none;
+    }
+
+    h1 {
+      font-size: 48px;
+    }
+
+    footer {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .full-width-mobile {
+      width: 100%;
+    }
+
+    .footer-left {
+      text-align: center;
+      margin-bottom: 32px;
+      padding-right: 0;
+    }
+
+  }
+
+  @media (max-width:800px) {
+    .section-quicklinks {
+      flex-direction: column;
+      align-items: center;
+      gap: 100px;
+    }
+  }
+}
