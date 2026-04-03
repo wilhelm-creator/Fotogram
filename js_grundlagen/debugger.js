@@ -1,18 +1,22 @@
-function init() {
-    console.log(1)
-    console.log(2)
-    console.log(3)
+let count = 0;
+
+function init(){
+
+    debuggerOutput('init');
+
+    testTwo("testTwo");
 }
 
-function testOne() {
-    
+function testOne(){
+    debuggerOutput('testOne');
 }
 
-function testTwo() {
-    
+function testTwo(text){
+    debuggerOutput(text);
 }
 
-function debuggerOutput(test) {
-    let debuggerLogRef = document.getElementById("debugger_log");
-    debuggerLogRef.innerHTML = test;
+function debuggerOutput(text){
+    count++;
+    let debuggerLogRef = document.getElementById('debugger_log');
+    debuggerLogRef.innerHTML = text + count;
 }

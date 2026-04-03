@@ -4,7 +4,7 @@
 
 // hallowelt = 2025; // jetzt wird 2025 gelesen weil es von oben nach unten gelesen wird
 
-console.log("Hallo World"); //sobald ich jetzt hallo weld- 
+// console.log(hallowelt); //sobald ich jetzt hallo weld- 
                         // ausgeben lasse erscheint 2025 in der console
                                                 
 
@@ -22,11 +22,11 @@ console.log("Hallo World"); //sobald ich jetzt hallo weld-
 
 // Datentypen
 
-// let myStrings = "http://127.0.0.1:5500/index.html" //einfach nur ein text
+// let myStrings = "http://127.0.0.1:5500/index.html" // Strings sind text
 
-// let myNumber = 41.123; // eifach eine zahl
-// let myFloat = 41.12;   // ist eine kommerzahl
-// let myInt = 32;        // ist eine Ganzzahl
+// let myNumber = 41.123; // einfache eine zahl
+// let myFloat = 41.12;   // Float ist eine kommerzahl
+// let myInt = 32;        // Integer ist eine Ganzzahl
 
 // let myBoolean = true;   // true oder false
 

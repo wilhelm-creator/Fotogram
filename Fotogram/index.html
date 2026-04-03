@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="init()">
+    <header class="header">
+        <div>
+            <img src="./assets/icons/Capa_1.svg" alt="Fotogram Bild">
+        </div>
+    </header>
+    <main class="main">
+        <section class="gallery-section">
+        <h1>
+            Your personal photo album
+        </h1>
+        <div id="gallery" class="gallery"></div>
+        </section>
+    </main>
+
+    <dialog id="dialog" class="dialog">
+        <header>
+            <button onclick="closeDialog()"><img src="./assets/icons/Close-icon.svg" alt=""></button>
+        </header>
+        <section>
+            <img id="dialog-image" src="" alt="">
+        </section>
+        <footer>
+        
+        </footer>
+    </dialog>
+
+    <footer>
+<div>
+    <img src="./assets/icons/Frame_6.svg" alt="Developer Akademie Logo">
+</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

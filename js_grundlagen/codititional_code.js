@@ -2,12 +2,12 @@
 //Boolean 
 //Operatoren
 
-let myCondition = true; //mit ! vor true wierd es zu false (not operator "!")
+let myCondition = true; //mit ! vor true wierd es zu false (not operator "!") ! dreht es um 
 
 myCondition = !myCondition; // ergibt false
 
 
-myCondition = false || false || true; // or operator (oder)
+myCondition = false || false; // or operator (oder)
 
 
 myCondition = false && false; // and operator    (und)
@@ -76,12 +76,12 @@ myCondition = 45 !== "47"; //== testet ob nicht exakt gleich, mit type ->true
 
 //console.log((7 < 5) == !(10 >= 10));   //->true
 
-//console.log((4 >= 4) && (8 < 15) && (3 == 3));   //-> true
+// console.log((4 >= 4) && (8 < 15) && (3 == 3));   //-> true
 
 
 
 let myIfCondition = false;
-
+// 
 if (myIfCondition) {
     console.log("Hallo World if teil");
 } else if (!myIfCondition) {
@@ -93,27 +93,27 @@ if (myIfCondition) {
 
 //ÜBUNGEN
 
-// // Aufgabe 1:a
+// Aufgabe 1:a
 // if (5 <= 10) {
-//     console.log("a");
+    // console.log("a");
 // }
 
 // // Aufgabe 2:b
 // if (15 == 15) {
-//     console.log("b");
+    // console.log("b");
 // }
 
 // // Aufgabe 3:c
 // if (20 > 10) {
-//     console.log("c");
+    // console.log("c");
 // }
 
 // // Aufgabe 4:a
 // if (7 <= 7) {
-//     console.log("a");
+    // console.log("a");
 // } else {
-//     console.log("b");
-// }
+    // console.log("b");
+//  }
 
 // // Aufgabe 5:a
 // if (10 > 5) {
@@ -140,14 +140,15 @@ if (myIfCondition) {
 //     console.log("c");
 // }
 
-// // Aufgabe 8:b
+
+// // // Aufgabe 8:b
 // if (6 != 6) {
 //     console.log("a");
 // } else if (15 <= 20) {
 //     console.log("b");
 // } else {
 //     console.log("c");
-// }
+// } 
 
 // // Aufgabe 9:c
 // if (7 < 5) {
