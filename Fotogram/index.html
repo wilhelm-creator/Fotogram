@@ -10,10 +10,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./assets/icons/Group (1).svg">
 </head>
 
 <body onload="init()">
-    <header class="header">
+    <header>
         <div>
             <img src="./assets/icons/Capa_1.svg" alt="Fotogram Bild">
         </div>
@@ -27,16 +28,7 @@
         </section>
     </main>
 
-    <dialog id="dialog" class="dialog">
-        <header>
-            <button onclick="closeDialog()"><img src="./assets/icons/Close-icon.svg" alt=""></button>
-        </header>
-        <section>
-            <img id="dialog-image" src="" alt="">
-        </section>
-        <footer>
-        
-        </footer>
+    <dialog id="dialog" class="dialog" aria-labelledby="dialog-title">
     </dialog>
 
     <footer>
